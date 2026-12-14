@@ -1,0 +1,214 @@
+{
+  "siteTitle": "Beverly Nicole Siton | Personal Portfolio",
+  "navigation": [
+    { "label": "Home", "target": "home", "icon": "home" },
+    { "label": "About", "target": "about", "icon": "user" },
+    { "label": "Skills", "target": "skills", "icon": "layers" },
+    { "label": "Projects", "target": "projects", "icon": "folder" },
+    { "label": "Education", "target": "education", "icon": "book" },
+    { "label": "Contact", "target": "contact", "icon": "mail" }
+  ],
+  "sections": {
+    "about": {
+      "title": "The Person Behind the Work",
+      "intro": "A little about my academic journey, interests, and perspective."
+    },
+    "skills": {
+      "title": "Technical Proficiencies",
+      "intro": "Technologies, tools, and skills explored through academic and personal projects."
+    },
+    "projects": {
+      "title": "Selected Works",
+      "intro": "A curated collection of prototypes, collaborative projects, and independent work."
+    },
+    "education": {
+      "title": "Academic Background",
+      "intro": "My educational foundation and ongoing development."
+    },
+    "contact": {
+      "title": "Professional Correspondence",
+      "intro": [
+        "I welcome opportunities to connect with individuals and organizations working in technology, particularly in software and web development.",
+        "As I work toward gaining professional experience through an internship, I remain open to meaningful collaborations, new perspectives, and opportunities to contribute while continuing to learn.",
+        "For professional inquiries, internship opportunities, or potential collaborations, I would be pleased to hear from you."
+      ]
+    }
+  },
+  "personalInfo": {
+    "profileName": "Beverly Nicole Siton",
+    "greetingName": "Nicole",
+    "title": "Aspiring IT Professional",
+    "roles": ["Web Development", "Software Development", "Digital Design"],
+    "tagline": "A mind for technology, an eye for design.",
+    "scriptLine": "Every idea begins somewhere. This is where mine take shape.",
+    "greeting": "Hello, I'm",
+    "greetings": {
+      "morning": "Good morning, I'm",
+      "afternoon": "Good afternoon, I'm",
+      "evening": "Good evening, I'm"
+    },
+    "intro": "An aspiring IT professional with an interest in software development, web technologies, and digital design.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Beverly Nicole Siton wearing a black blazer and white top, shot against a dark studio background",
+    "location": "Butuan City, Philippines",
+    "email": "beverlynicolesiton@gmail.com",
+    "emailLabel": "Send an Inquiry",
+    "phone": "+639272807981",
+    "phoneDisplay": "+63 927 280 7981",
+    "cta": { "label": "Explore Selected Works", "href": "#projects" },
+    "secondaryCta": { "label": "View My Background", "href": "#about" },
+    "heroCards": [
+      { "icon": "code", "title": "Technology", "note": "Software and web development", "target": "skills" },
+      { "icon": "design", "title": "Design", "note": "Interfaces and digital design", "project": "CertiLink: Ampayon" }
+    ],
+    "about": {
+      "introduction": [
+        "I am Beverly Nicole Siton, a third-year Bachelor of Science in Information Technology student at Caraga State University, with an interest in software development, web technologies, and digital design.",
+        "My academic journey has allowed me to explore the relationship between technology and practical problem-solving through collaborative projects, independent exploration, and hands-on development. From designing user interfaces to working with computer vision applications, I approach each undertaking as an opportunity to expand my technical understanding and refine my perspective.",
+        "I value thoughtful execution, continuous learning, and the ability to translate ideas into functional, meaningful solutions. As I continue developing my capabilities, I aspire to contribute to projects that bring together technical proficiency, creativity, and purposeful innovation."
+      ],
+      "interests": [
+        "Web development",
+        "Interface design in Figma",
+        "Computer vision",
+        "Software development"
+      ],
+      "goals": "I want to complete an internship in software or web development and keep growing as a developer."
+    }
+  },
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "label": "Explore My Repositories",
+      "url": "https://github.com/bevvy-boop",
+      "handle": "github.com/bevvy-boop",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "Connect on LinkedIn",
+      "url": "https://www.linkedin.com/in/beverly-nicole-siton-07841337b",
+      "handle": "linkedin.com/in/beverly-nicole-siton-07841337b",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Discord",
+      "username": "beverlynicolesiton",
+      "icon": "discord"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["JavaScript", "Python", "PHP", "HTML5", "CSS3"]
+    },
+    {
+      "category": "Frameworks and libraries",
+      "items": ["Vue.js", "Nuxt", "Tailwind CSS", "OpenCV", "PyTorch"]
+    },
+    {
+      "category": "Tools and design",
+      "items": ["Git and GitHub", "Figma", "Figma Make", "Jupyter Notebook"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University, Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "period": "2024 to present",
+      "description": "Third-year student at the College of Computing and Information Sciences in Butuan City."
+    },
+    {
+      "institution": "Taligaman National High School",
+      "program": "Senior High School, Home Economics (TVL track)",
+      "period": "2022 to 2024",
+      "description": "Completed senior high school in the Home Economics strand of the TVL track."
+    }
+  ],
+  "projects": [
+    {
+      "title": "CertiLink: Ampayon",
+      "status": "Prototype",
+      "featured": true,
+      "description": "A UI design for a smart certificate request system for Barangay Ampayon, built in Figma Make. The design covers online requests, appointments, and request status tracking. This is a design prototype, not a deployed application.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Cover graphic for the CertiLink: Ampayon design",
+      "technologies": ["Figma Make", "UI design"],
+      "link": "https://www.figma.com/make/SQAbzYzJf7EgnLuxx28S73/Barangay-Clearance-System-UI?fullscreen=1&t=edBDN3laXWFjAlnQ-1&code-node-id=0-9"
+    },
+    {
+      "title": "AttendEase",
+      "status": "Class project",
+      "featured": false,
+      "description": "A group project for a college attendance tracking and early warning system, with a Nuxt front end and a NestJS, Prisma and MySQL back end. My part was the front end, including the student screens.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Cover graphic for the AttendEase attendance tracking and early warning system project",
+      "technologies": ["Nuxt", "Vue.js", "NestJS", "Prisma", "MySQL"],
+      "link": "https://github.com/bevvy-boop/attendease-system"
+    },
+    {
+      "title": "Motion-Triggered Security Camera",
+      "status": "Class project",
+      "featured": false,
+      "description": "A group project for a computer vision course. The camera detects movement using frame differencing, draws bounding boxes around it, and saves screenshots automatically. I handled the output, documentation, GitHub and presentation.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover graphic for the Motion-Triggered Security Camera project",
+      "technologies": ["Python", "OpenCV", "Jupyter Notebook"],
+      "link": "https://github.com/bevvy-boop/motion-security-camera"
+    },
+    {
+      "title": "Students Records Reviewer",
+      "status": "Repository",
+      "featured": false,
+      "description": "A JavaScript tool for viewing and reviewing student records.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Cover graphic for the Students Records Reviewer project",
+      "technologies": ["JavaScript"],
+      "link": "https://github.com/bevvy-boop/students-records-reviewer"
+    },
+    {
+      "title": "CSU Calc",
+      "status": "Repository",
+      "featured": false,
+      "description": "A calculator built with JavaScript.",
+      "image": "images/project5.jpg",
+      "imageAlt": "Cover graphic for the CSU Calc project",
+      "technologies": ["JavaScript"],
+      "link": "https://github.com/bevvy-boop/csu-calc"
+    },
+    {
+      "title": "Student Info",
+      "status": "Repository",
+      "featured": false,
+      "description": "A project for storing and showing student information.",
+      "image": "images/project6.jpg",
+      "imageAlt": "Cover graphic for the Student Info project",
+      "technologies": ["GitHub"],
+      "link": "https://github.com/bevvy-boop/student-info"
+    },
+    {
+      "title": "My Profile",
+      "status": "Repository",
+      "featured": false,
+      "description": "My personal profile page, built with Vue.",
+      "image": "images/project7.jpg",
+      "imageAlt": "Cover graphic for the My Profile project",
+      "technologies": ["Vue.js"],
+      "link": "https://github.com/bevvy-boop/my-profile"
+    },
+    {
+      "title": "Student API",
+      "status": "Fork",
+      "featured": false,
+      "description": "A PHP API for student data, forked from mattmorz/student-api. The original work belongs to its author.",
+      "image": "images/project8.jpg",
+      "imageAlt": "Cover graphic for the Student API forked repository",
+      "technologies": ["PHP"],
+      "link": "https://github.com/bevvy-boop/student-api"
+    }
+  ],
+  "footer": {
+    "identity": "Beverly Nicole Siton",
+    "statement": "Aspiring IT Professional · Butuan City, Philippines"
+  }
+}

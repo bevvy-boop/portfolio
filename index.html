@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beverly Nicole Siton | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Beverly Nicole Siton, a BS Information Technology student interested in software development, web technologies, and digital design.">
+  <meta name="theme-color" content="#FCEEF3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="sidebar" id="site-header">
+    <div class="sidebar-bar">
+      <a class="brand" href="#home" id="brand"></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar-panel" aria-label="Open menu">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+    <div class="sidebar-panel" id="sidebar-panel">
+      <figure class="avatar" id="avatar"></figure>
+      <p class="sidebar-name" id="sidebar-name"></p>
+      <p class="sidebar-title" id="sidebar-title"></p>
+      <nav class="site-nav" id="site-nav" aria-label="Main"></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div id="status" class="status" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <span id="status-text">Loading portfolio…</span>
+    </div>
+
+    <main id="main" tabindex="-1" hidden>
+      <section id="home" class="hero view" aria-labelledby="hero-heading"></section>
+      <section id="about" class="section view" aria-labelledby="about-heading"></section>
+      <section id="skills" class="section view" aria-labelledby="skills-heading"></section>
+      <section id="projects" class="section view" aria-labelledby="projects-heading"></section>
+      <section id="education" class="section view" aria-labelledby="education-heading"></section>
+      <section id="contact" class="section view" aria-labelledby="contact-heading"></section>
+    </main>
+
+    <footer class="site-footer" id="site-footer" hidden></footer>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" hidden>Return to Top</button>
+
+  <dialog class="detail" id="detail" aria-labelledby="detail-title">
+    <button class="detail-close" id="detail-close" type="button" aria-label="Close details">×</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
