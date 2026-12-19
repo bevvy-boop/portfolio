@@ -8,6 +8,14 @@
     { "label": "Education", "target": "education", "icon": "book" },
     { "label": "Contact", "target": "contact", "icon": "mail" }
   ],
+  "related": {
+    "Git and GitHub": ["GitHub"],
+    "Figma": ["Figma Make", "UI design"],
+    "Web development": ["JavaScript", "Nuxt", "Vue.js", "PHP"],
+    "Interface design in Figma": ["Figma Make", "UI design"],
+    "Computer vision": ["OpenCV"],
+    "Software development": ["JavaScript", "Python", "PHP", "NestJS"]
+  },
   "sections": {
     "about": {
       "title": "The Person Behind the Work",
@@ -50,7 +58,7 @@
     "intro": "An aspiring IT professional with an interest in software development, web technologies, and digital design.",
     "profileImage": "images/profile.jpg",
     "profileAlt": "Portrait of Beverly Nicole Siton wearing a black blazer and white top, shot against a dark studio background",
-    "location": "Butuan City, Philippines",
+    "location": "Amapayon, Butuan City, Philippines",
     "email": "beverlynicolesiton@gmail.com",
     "emailLabel": "Send an Inquiry",
     "phone": "+639272807981",
